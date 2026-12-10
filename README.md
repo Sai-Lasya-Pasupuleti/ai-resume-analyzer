@@ -64,8 +64,9 @@ The app returned:
 
 ```
 Resume Match Score   16.87%
-Matched Skills       8   (Python, SQL, Data Analysis, Pandas, Git, Excel, Communication, Data Visualization)
-Missing Skills       3   (Machine Learning, AWS, Docker)
+Matched Skills       8   Python, SQL, Data Analysis, Pandas, Git, Excel,
+                         Communication, Data Visualization
+Missing Skills       3   Machine Learning, AWS, Docker
 ```
 
 The match score is low even though most skills match. TF-IDF compares all of the words in both documents, and a full resume contains many words that never appear in a short job posting. The skill lists are the more useful signal, and the app says so on screen.
